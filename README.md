@@ -26,7 +26,7 @@ To download a file, simply click the corresponding link. If you encounter any is
 | **botX Sales** | 10.0.1 | [Download](https://github.com/core-usa/botx/releases/download/10/botX_Sales_10_0_1.apk) |
 | **botX KDS** | 10.0.0 | [Download](https://github.com/core-usa/botx/releases/download/10/botX_KDS_10_0_0.apk) |
 | **botX Kiosk** | 9.0.0 | [Download](https://github.com/core-usa/botx/releases/download/9/botX_Kiosk_9_0_0.apk) |
-| **botX Manager** | 7.0.0 | [Download](https://github.com/core-usa/botx/releases/download/7/botX_Manager_7_0_0.apk) |
+| **botX Manager** | 12.0.0 | [Download](https://github.com/core-usa/botx/releases/download/12/botX_Manager_12_0_0.apk) |
 
 ### Old Versions
 
