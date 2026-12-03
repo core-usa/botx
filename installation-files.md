@@ -1,5 +1,13 @@
 🎉 Welcome to botX APK Repository!
 
+### Version 12
+
+| Application | Version | Download |
+|---|---|---|
+| **botX Sales** | 12.0.0 | [Download](https://github.com/core-usa/botx/releases/download/12/botX_Sales_12_0_0.apk) |
+| **botX Kiosk** | 12.0.0 | [Download](https://github.com/core-usa/botx/releases/download/12/botX_Kiosk_12_0_0.apk) |
+| **botX Manager** | 12.0.0 | [Download](https://github.com/core-usa/botx/releases/download/12/botX_Manager_12_0_0.apk) |
+
 ### Version 10
 
 | Application | Version | Download |
