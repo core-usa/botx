@@ -4,7 +4,7 @@
 
 | Application | Version | Download |
 |---|---|---|
-| **botX Sales** | 13.0.0 | [Download](https://github.com/core-usa/botx/releases/download/13/botX_Sales_13_0_0.apk) |
+| **botX Sales** | 13.0.0 | [Download](https://github.com/core-usa/botx/releases/download/13/botX_POS_13_0_0.apk) |
 | **botX Kiosk** | 13.0.0 | [Download](https://github.com/core-usa/botx/releases/download/13/botX_Kiosk_13_0_0.apk) |
 
 ### Version 12
